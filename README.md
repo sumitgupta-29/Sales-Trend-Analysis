@@ -21,4 +21,4 @@ Python (Pandas, Matplotlib), SQL, Excel, Power BI
 - Top categories showed a steady upward trend.
 
 ## PowerBI Dashboard
-![powerBI Dashboard](powerbi_dashboardsale.png)
+![powerBI Dashboard](powerbi_dashboardsale.png.jpeg)
