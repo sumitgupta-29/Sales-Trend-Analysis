@@ -20,8 +20,5 @@ Python (Pandas, Matplotlib), SQL, Excel, Power BI
 - Sales showed clear seasonal peaks across the year.
 - Top categories showed a steady upward trend.
 
-## Folder structure
-
-- `notebooks/`: Python analysis notebook
-- `sql/`: SQL queries
-- `dashboard/`: Power BI screenshots
+## PowerBI Dashboard
+![powerBI Dashboard](powerbi_dashboardsale.png)
