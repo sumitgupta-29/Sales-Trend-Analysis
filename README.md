@@ -22,4 +22,4 @@ Python (Pandas, Matplotlib), SQL, Excel, Power BI
 
 ## PowerBI Dashboard
 ![Power BI Dashboard]
-(powerbi_dashboardsale.png.png)
+(powerbi_dashboardsales.png.png)
